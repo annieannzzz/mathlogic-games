@@ -1,5 +1,14 @@
 # Math and logic games
 
+Test play at https://nvlled.github.io/mathlogic-games/
+
+[![demo](https://i.ytimg.com/vi/mAKdA_0H4x8/hqdefault.jpg)](https://www.youtube.com/watch?v=mAKdA_0H4x8 "demo") 
+<br>*click image to view*
+
+This was for a school project, where the idea was to use an alternative
+representation for numbers (in this case, game sprites) to teach the
+idea of algebraic manipulations through games.
+
 ## Development
 Run `./dev.sh` in a terminal.
 
